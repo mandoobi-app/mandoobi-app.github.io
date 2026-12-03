@@ -1,0 +1,1 @@
+[{"relation":["delegate_permission/common.handle_all_urls","delegate_permission/common.get_login_creds"],"target":{"namespace":"android_app","package_name":"com.mandoobi.app","sha256_cert_fingerprints":["86:8B:65:95:E6:56:B3:AC:E1:31:E5:D0:4D:58:0B:A1:79:10:B1:B1:98:37:92:F3:7C:B7:96:E0:A6:68:65:49"]}}]
