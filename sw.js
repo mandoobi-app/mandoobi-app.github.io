@@ -1,5 +1,6 @@
-const CACHE = 'mandoobi-v1';
+const CACHE = 'mandoobi-v4';
 const SHELL = ['./', './index.html', './style.css', './app.js', './manifest.webmanifest',
+  './cairo-arabic.woff2', './cairo-latin.woff2', './cairo-latin-ext.woff2',
   './icon-192.png', './icon-512.png', './maskable-512.png', './apple-touch-icon.png', './favicon-32.png'];
 
 self.addEventListener('install', e => {
